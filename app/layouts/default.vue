@@ -8,6 +8,11 @@
           <NuxtLink to="/strapi-nitro" class="header__link">Strapi + Nitro</NuxtLink>
           <NuxtLink to="/directus-nitro" class="header__link">Directus + Nitro</NuxtLink>
           <NuxtLink to="/directus-direct" class="header__link">Directus Direct</NuxtLink>
+          <span class="header__sep">|</span>
+          <NuxtLink to="/news" class="header__link header__link--bank">Новости</NuxtLink>
+          <NuxtLink to="/documents" class="header__link header__link--bank">Документы</NuxtLink>
+          <NuxtLink to="/vacancies" class="header__link header__link--bank">Вакансии</NuxtLink>
+          <NuxtLink to="/tenders" class="header__link header__link--bank">Тендеры</NuxtLink>
         </nav>
       </div>
     </header>
@@ -76,6 +81,15 @@ body {
 .header__link.router-link-active {
   background: #2d3748;
   color: #e2e8f0;
+}
+
+.header__sep { color: #2d3748; padding: 0 4px; }
+
+.header__link--bank { color: #60a5fa; }
+.header__link--bank:hover,
+.header__link--bank.router-link-active {
+  background: rgba(59,130,246,0.1);
+  color: #93c5fd;
 }
 
 .main {
